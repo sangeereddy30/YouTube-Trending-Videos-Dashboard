@@ -1,0 +1,43 @@
+2025-10-15 22:29:13,465:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-10-15 22:29:13,485:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-10-15 22:29:15,630:INFO:Inserted 20 records into MongoDB.
+2025-10-15 22:29:15,630:INFO:\u2705 Pipeline executed successfully.
+2025-10-15 22:30:35,220:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-10-15 22:30:35,220:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-10-15 22:30:36,343:INFO:Inserted 20 records into MongoDB.
+2025-10-15 22:30:36,343:INFO:\u2705 Pipeline executed successfully.
+2025-10-16 22:11:15,059:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-10-16 22:11:15,080:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-10-16 22:11:17,495:INFO:Inserted 20 records into MongoDB.
+2025-10-16 22:11:17,495:INFO:\u2705 Pipeline executed successfully.
+2025-10-16 22:12:33,505:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-10-16 22:12:33,509:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-10-16 22:12:34,705:INFO:Inserted 20 records into MongoDB.
+2025-10-16 22:12:34,705:INFO:\u2705 Pipeline executed successfully.
+2025-10-16 22:25:55,167:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-10-16 22:25:55,170:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-10-16 22:25:56,210:INFO:\u2705 Pipeline executed successfully.
+2025-11-24 22:56:48,755:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-11-24 22:56:48,761:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-11-24 22:57:19,482:ERROR:\u274c Error: SSL handshake failed: ac-o7qlath-shard-00-02.kwl4xjg.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-o7qlath-shard-00-00.kwl4xjg.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms),SSL handshake failed: ac-o7qlath-shard-00-01.kwl4xjg.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms), Timeout: 30s, Topology Description: <TopologyDescription id: 692495596658d1561e500a9b, topology_type: ReplicaSetNoPrimary, servers: [<ServerDescription ('ac-o7qlath-shard-00-00.kwl4xjg.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-o7qlath-shard-00-00.kwl4xjg.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-o7qlath-shard-00-01.kwl4xjg.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-o7qlath-shard-00-01.kwl4xjg.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>, <ServerDescription ('ac-o7qlath-shard-00-02.kwl4xjg.mongodb.net', 27017) server_type: Unknown, rtt: None, error=AutoReconnect('SSL handshake failed: ac-o7qlath-shard-00-02.kwl4xjg.mongodb.net:27017: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1000) (configured timeouts: socketTimeoutMS: 20000.0ms, connectTimeoutMS: 20000.0ms)')>]>
+2025-11-24 23:22:01,761:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-11-24 23:22:01,783:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-11-24 23:22:05,431:INFO:\u2705 Pipeline executed successfully.
+2025-12-07 17:56:53,818:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-12-07 17:56:53,840:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-12-07 17:56:55,782:INFO:\u2705 Pipeline executed successfully.
+2025-12-08 13:40:04,318:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-12-08 13:40:04,326:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-12-08 13:40:49,573:INFO:\u2705 Pipeline executed successfully.
+2025-12-08 13:42:36,115:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-12-08 13:42:36,128:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-12-08 13:42:39,601:INFO:\u2705 Pipeline executed successfully.
+2025-12-08 14:10:23,127:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2025-12-08 14:10:23,142:INFO:file_cache is only supported with oauth2client<4.0.0
+2025-12-08 14:10:23,468:ERROR:\u274c Error: Unable to find the server at youtube.googleapis.com
+2026-11-25 19:23:47,917:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2026-11-25 19:23:47,931:INFO:file_cache is only supported with oauth2client<4.0.0
+2026-11-25 19:23:50,495:INFO:\u2705 Pipeline executed successfully.
+2026-11-25 19:56:58,163:INFO:\U0001f680 Starting YouTube ETL Pipeline...
+2026-11-25 19:56:58,185:INFO:file_cache is only supported with oauth2client<4.0.0
+2026-11-25 19:56:59,169:ERROR:\u274c Error: name 'video_id' is not defined

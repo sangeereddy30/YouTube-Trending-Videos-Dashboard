@@ -1,0 +1,82 @@
+2025-10-16 00:21:54,112 - INFO - \U0001f680 Starting YouTube ETL Pipeline...
+2025-10-16 00:21:54,112 - INFO - \u2705 Data extraction successful.
+2025-10-16 00:21:54,112 - INFO - \u2705 Data loaded to MongoDB successfully.
+2025-10-16 00:21:54,112 - INFO - \U0001f3c1 ETL Pipeline completed.
+
+2026-11-25 19:18:43,460 - INFO - \U0001f680 Starting YouTube ETL Pipeline...
+2026-11-25 19:18:43,466 - INFO - \u2705 Data extraction successful.
+2026-11-25 19:18:43,466 - INFO - \u2705 Data loaded to MongoDB successfully.
+2026-11-25 19:18:43,467 - INFO - \U0001f3c1 ETL Pipeline completed.
+
+2026-11-25 20:41:06,183 - INFO - 🚀 Starting YouTube ETL Pipeline for IN
+2026-11-25 20:41:06,192 - INFO - Starting extraction for region: IN
+2026-11-25 20:41:06,230 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-11-25 20:41:09,235 - INFO - MongoDB load completed. Inserted: 0, Updated: 30
+2026-11-25 20:41:09,331 - INFO - Completed region IN. Fetched 30 videos.
+2026-11-25 20:41:09,331 - INFO - ✅ Data extraction and MongoDB loading successful.
+2026-11-25 20:41:09,331 - INFO - Total videos processed: 30
+2026-11-25 20:41:09,331 - INFO - 🏁 ETL Pipeline completed.
+
+2026-11-25 20:41:34,823 - INFO - 🚀 Starting YouTube ETL Pipeline for US
+2026-11-25 20:41:34,823 - INFO - Starting extraction for region: US
+2026-11-25 20:41:34,826 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-11-25 20:41:37,425 - INFO - MongoDB load completed. Inserted: 30, Updated: 0
+2026-11-25 20:41:37,488 - INFO - Completed region US. Fetched 30 videos.
+2026-11-25 20:41:37,488 - INFO - ✅ Data extraction and MongoDB loading successful.
+2026-11-25 20:41:37,488 - INFO - Total videos processed: 30
+2026-11-25 20:41:37,488 - INFO - 🏁 ETL Pipeline completed.
+
+2026-11-25 21:08:08,528 - INFO - 🚀 Starting YouTube ETL Pipeline for GB
+2026-11-25 21:08:08,537 - INFO - Starting extraction for region: GB
+2026-11-25 21:08:08,558 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-11-25 21:08:11,149 - INFO - MongoDB load completed. Inserted: 0, Updated: 29
+2026-11-25 21:08:11,218 - INFO - Completed region GB. Fetched 29 videos.
+2026-11-25 21:08:11,218 - INFO - ✅ Data extraction and MongoDB loading successful.
+2026-11-25 21:08:11,218 - INFO - Total videos processed: 29
+2026-11-25 21:08:11,219 - INFO - 🏁 ETL Pipeline completed.
+
+2026-11-25 21:08:24,207 - INFO - 🚀 Starting YouTube ETL Pipeline for CA
+2026-11-25 21:08:24,207 - INFO - Starting extraction for region: CA
+2026-11-25 21:08:24,215 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-11-25 21:08:26,251 - INFO - MongoDB load completed. Inserted: 30, Updated: 0
+2026-11-25 21:08:26,323 - INFO - Completed region CA. Fetched 30 videos.
+2026-11-25 21:08:26,323 - INFO - ✅ Data extraction and MongoDB loading successful.
+2026-11-25 21:08:26,323 - INFO - Total videos processed: 30
+2026-11-25 21:08:26,323 - INFO - 🏁 ETL Pipeline completed.
+
+2026-11-25 21:08:39,675 - INFO - 🚀 Starting YouTube ETL Pipeline for AU
+2026-11-25 21:08:39,675 - INFO - Starting extraction for region: AU
+2026-11-25 21:08:39,684 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-11-25 21:08:42,114 - INFO - MongoDB load completed. Inserted: 30, Updated: 0
+2026-11-25 21:08:42,191 - INFO - Completed region AU. Fetched 30 videos.
+2026-11-25 21:08:42,191 - INFO - ✅ Data extraction and MongoDB loading successful.
+2026-11-25 21:08:42,191 - INFO - Total videos processed: 30
+2026-11-25 21:08:42,192 - INFO - 🏁 ETL Pipeline completed.
+
+2026-11-25 21:08:54,423 - INFO - 🚀 Starting YouTube ETL Pipeline for DE
+2026-11-25 21:08:54,424 - INFO - Starting extraction for region: DE
+2026-11-25 21:08:54,434 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-11-25 21:08:56,820 - INFO - MongoDB load completed. Inserted: 30, Updated: 0
+2026-11-25 21:08:56,900 - INFO - Completed region DE. Fetched 30 videos.
+2026-11-25 21:08:56,900 - INFO - ✅ Data extraction and MongoDB loading successful.
+2026-11-25 21:08:56,900 - INFO - Total videos processed: 30
+2026-11-25 21:08:56,900 - INFO - 🏁 ETL Pipeline completed.
+
+2026-11-25 23:56:24,489 - INFO - 🚀 Starting YouTube ETL Pipeline for IN
+2026-11-25 23:56:24,490 - INFO - Starting extraction for region: IN
+2026-11-25 23:56:24,499 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-11-25 23:56:51,727 - INFO - MongoDB load completed. Inserted: 0, Updated: 30
+2026-11-25 23:56:53,565 - INFO - Completed region IN. Fetched 30 videos.
+2026-11-25 23:56:53,565 - INFO - ✅ Data extraction and MongoDB loading successful.
+2026-11-25 23:56:53,565 - INFO - Total videos processed: 30
+2026-11-25 23:56:53,568 - INFO - 🏁 ETL Pipeline completed.
+
+2026-11-26 00:00:43,274 - INFO - 🚀 Starting YouTube ETL Pipeline for US
+2026-11-26 00:00:43,274 - INFO - Starting extraction for region: US
+2026-11-26 00:00:43,283 - INFO - file_cache is only supported with oauth2client<4.0.0
+2026-11-26 00:00:45,870 - INFO - MongoDB load completed. Inserted: 0, Updated: 29
+2026-11-26 00:00:45,938 - INFO - Completed region US. Fetched 29 videos.
+2026-11-26 00:00:45,938 - INFO - ✅ Data extraction and MongoDB loading successful.
+2026-11-26 00:00:45,938 - INFO - Total videos processed: 29
+2026-11-26 00:00:45,938 - INFO - 🏁 ETL Pipeline completed.
+
