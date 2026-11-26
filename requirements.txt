@@ -4,3 +4,4 @@ plotly
 pymongo
 streamlit-lottie
 requests
+google-api-python-client
