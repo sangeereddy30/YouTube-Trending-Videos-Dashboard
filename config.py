@@ -1,7 +1,7 @@
 # YouTube API
-YOUTUBE_API_KEY = "xxx"
+YOUTUBE_API_KEY = "AIzaSyCMETYE1qmlMKzIms8ZGrU7qLwAIo6XkL"
 # MongoDB Atlas
-MONGO_URI = "xxxxx"
+MONGO_URI = "mongodb+srv://youtube_user:youtube@youtubecluster.g5piuwa.mongodb.net/"
 DB_NAME = "YouTubeData"
 COLLECTION_NAME = "TrendingVideos"
 
