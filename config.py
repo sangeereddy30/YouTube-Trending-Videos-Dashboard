@@ -1,11 +1,24 @@
-# YouTube API
-YOUTUBE_API_KEY = "AIzaSyCMETYE1qmlMKzIms8ZGrU7qLwAIo6XkL"
-# MongoDB Atlas
-MONGO_URI = "mongodb+srv://youtube_user:youtube@youtubecluster.g5piuwa.mongodb.net/"
+import os
+
+def get_secret(key, default=None):
+    value = os.getenv(key)
+
+    if value:
+        return value
+
+    try:
+        import streamlit as st
+        return st.secrets.get(key, default)
+    except Exception:
+        return default
+
+
+YOUTUBE_API_KEY = get_secret("YOUTUBE_API_KEY")
+MONGO_URI = get_secret("MONGO_URI")
+
 DB_NAME = "YouTubeData"
 COLLECTION_NAME = "TrendingVideos"
 
-# Supported YouTube regions
 COUNTRIES = {
     "India": "IN",
     "United States": "US",
@@ -24,8 +37,5 @@ COUNTRIES = {
     "Spain": "ES"
 }
 
-# Default region for standalone ETL execution
 REGION_CODE = "US"
-
-# Number of videos to fetch per country
 MAX_RESULTS = 30
